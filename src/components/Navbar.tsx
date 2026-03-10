@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { ThemeToggle } from "./ThemeToggle";
 
 export default function Navbar() {
   const pathname = usePathname();
@@ -20,6 +21,7 @@ export default function Navbar() {
         top: 0,
         zIndex: 100,
         borderBottom: "1px solid var(--border-subtle)",
+        transition: "background-color 0.5s ease, border-color 0.5s ease",
       }}
     >
       <nav
@@ -54,6 +56,7 @@ export default function Navbar() {
               color: "white",
               fontSize: 14,
               fontWeight: 700,
+              transition: "background-color 0.5s ease",
             }}
           >
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
@@ -69,6 +72,7 @@ export default function Navbar() {
               fontWeight: 600,
               letterSpacing: "-0.03em",
               color: "var(--text-main)",
+              transition: "color 0.5s ease",
             }}
           >
             HireAI
@@ -89,7 +93,7 @@ export default function Navbar() {
                   fontWeight: isActive ? 500 : 400,
                   color: isActive ? "var(--text-main)" : "var(--text-muted)",
                   background: isActive ? "var(--bg-secondary)" : "transparent",
-                  transition: "all 200ms var(--ease-out-expo)",
+                  transition: "color 0.5s ease, background-color 0.5s ease",
                   textDecoration: "none",
                 }}
               >
@@ -100,6 +104,7 @@ export default function Navbar() {
         </div>
 
         <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
+          <ThemeToggle />
           <Link href="/upload" className="btn-primary" style={{ fontSize: 13, padding: "8px 16px" }}>
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
               <line x1="12" y1="5" x2="12" y2="19" />
