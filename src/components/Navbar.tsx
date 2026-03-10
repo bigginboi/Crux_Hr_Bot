@@ -75,7 +75,7 @@ export default function Navbar() {
               transition: "color 0.5s ease",
             }}
           >
-            HireAI
+            Crux
           </span>
         </Link>
 

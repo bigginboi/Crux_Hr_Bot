@@ -10,7 +10,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "HireAI — Virtual HR Agent",
+  title: "Crux — Virtual HR Agent",
   description:
     "AI-powered interviewer bot that automates resume screening, JD matching, and first-round voice interviews for modern hiring teams.",
   keywords: [
